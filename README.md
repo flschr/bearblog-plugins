@@ -61,12 +61,24 @@ Implements a dark/light mode toggle that remembers the user's preference in loca
 
 ---
 
-### Image Lazy Loading
-Automatically adds native `loading="lazy"` attribute to all images in your blog posts. Images load only when they're about to enter the viewport, improving page load performance and reducing bandwidth usage.
+### Image Loading
 
-**Installation** (Custom footer content):
+Image loading priority must be part of the rendered HTML. A footer script runs
+after the browser has already discovered the images, so it cannot reliably
+change their initial loading priority. The former `lazy-load.js` plugin has
+therefore been removed.
+
+Mark the likely above-the-fold/LCP image directly in the post markup:
+
 ```html
-<script src="https://flschr.github.io/bearblog-plugins/lazy-load.js" defer></script>
+<img src="hero.webp" alt="..." loading="eager" fetchpriority="high">
+```
+
+Use native lazy loading only for images that are expected to start below the
+fold:
+
+```html
+<img src="detail.webp" alt="..." loading="lazy">
 ```
 
 ---
