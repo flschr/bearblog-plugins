@@ -85,16 +85,6 @@ The CSP meta tag blocks all external iframe connections at browser level, preven
 
 ---
 
-### Image Lazy Loading
-Automatically adds native `loading="lazy"` attribute to all images in your blog posts. Images load only when they're about to enter the viewport, improving page load performance and reducing bandwidth usage.
-
-**Installation** (Custom footer content):
-```html
-<script src="https://flschr.github.io/bearblog-plugins/lazy-load.js" defer></script>
-```
-
----
-
 ### Custom Date Formatting
 Replaces default date formats throughout your blog with customizable formatting. Comes with German month names by default, but can be adapted to any language or format by editing the `format_string` variable in the script.
 
