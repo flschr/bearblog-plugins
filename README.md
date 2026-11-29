@@ -61,28 +61,6 @@ Implements a dark/light mode toggle that remembers the user's preference in loca
 
 ---
 
-### Image Loading
-
-Image loading priority must be part of the rendered HTML. A footer script runs
-after the browser has already discovered the images, so it cannot reliably
-change their initial loading priority. The former `lazy-load.js` plugin has
-therefore been removed.
-
-Mark the likely above-the-fold/LCP image directly in the post markup:
-
-```html
-<img src="hero.webp" alt="..." loading="eager" fetchpriority="high">
-```
-
-Use native lazy loading only for images that are expected to start below the
-fold:
-
-```html
-<img src="detail.webp" alt="..." loading="lazy">
-```
-
----
-
 ### Custom Date Formatting
 Replaces default date formats throughout your blog with customizable formatting. Comes with German month names by default, but can be adapted to any language or format by editing the `format_string` variable in the script.
 
