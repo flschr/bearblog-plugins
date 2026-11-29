@@ -1,6 +1,6 @@
 # Bear Blog Plugins
 
-A collection of plugins to enhance [Bear Blog](https://bearblog.dev/). Used on [fischr.org](https://fischr.org/).
+A collection of plugins to enhance [Bear Blog](https://bearblog.dev/). 
 
 ## Available Plugins
 
